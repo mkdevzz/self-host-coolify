@@ -1,13 +1,13 @@
 <div align="center">
 
 <!--
-  Banner image: save your own copy as assets/coolify-banner.png (or .webp).
-  Do not hotlink it from another site. Only use it if you have the right to
-  (you made it, or its license allows it) and credit the source in "Credits".
+  Banner image: hotlinked from calisia-code.pl (see "Credits").
+  If the link ever breaks, save your own copy as assets/coolify-banner.png
+  and change the src below to that path.
   Official Coolify logos, if you prefer them: https://coolify.io/branding
 -->
 <a href="https://coolify.io">
-  <img src="assets/coolify-banner.png" alt="Coolify" width="100%">
+  <img src="https://calisia-code.pl/api/media/file/coolify-banner-1000x667.avif" alt="Coolify" width="100%">
 </a>
 
 # Coolify Installation Guide
