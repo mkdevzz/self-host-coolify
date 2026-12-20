@@ -1,17 +1,13 @@
 <div align="center">
 
 <!--
-  Official Coolify logos: https://coolify.io/branding
-  Download the SVGs UNCHANGED and save them as:
-    assets/coolify-logo-white.svg  (for dark backgrounds)
-    assets/coolify-logo-black.svg  (for light backgrounds)
+  Banner image: save your own copy as assets/coolify-banner.png (or .webp).
+  Do not hotlink it from another site. Only use it if you have the right to
+  (you made it, or its license allows it) and credit the source in "Credits".
+  Official Coolify logos, if you prefer them: https://coolify.io/branding
 -->
 <a href="https://coolify.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/coolify-logo-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/coolify-logo-black.svg">
-    <img alt="Coolify" src="assets/coolify-logo-black.svg" width="120">
-  </picture>
+  <img src="assets/coolify-banner.png" alt="Coolify" width="100%">
 </a>
 
 # Coolify Installation Guide
@@ -270,6 +266,7 @@ apt -y install ufw
 
 - **[Coolify](https://coolify.io)** by [coolLabs Solutions Kft.](https://coollabs.io) and its [contributors](https://coolify.io/contributors). Source code: [github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
 - Installation steps are based on the [official Coolify documentation](https://coolify.io/docs/installation).
+- Banner image: source and author to be confirmed (originally found at `calisia-code.pl`). Replace this line with the real author, link and license, or remove the banner if it can't be credited.
 - Badges by [Shields.io](https://shields.io).
 
 *"Coolify" and the Coolify logo are trademarks of coolLabs Solutions Kft.*
@@ -287,7 +284,7 @@ apt -y install ufw
 
 ### Logo usage
 
-The Coolify logo appears here only to identify the software this guide is about. Per Coolify's branding guidelines, the logo files are used **unchanged**, with clear space around them, and are not presented as part of the author's own branding. For commercial use of the name or logo, get written permission from coolLabs.
+The Coolify name and logo appear here only to identify the software this guide is about. Coolify's branding guidelines ask that the logo is not altered, is not made more prominent than the author's own brand, and is not used as part of anyone else's logo. The banner at the top is not an official Coolify asset unless stated in the Credits. For commercial use of the name or logo, get written permission from coolLabs.
 
 ---
 
